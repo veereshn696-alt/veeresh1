@@ -18,3 +18,4 @@ fahrenheit = (temp * 9/5) + 32
 print("Temperature:", temp, "°C")
 print("Status:", status)
 print("Temperature in Fahrenheit:", fahrenheit, "°F")
+print("hlo")
